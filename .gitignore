@@ -22,3 +22,14 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+
+# dependências
+node_modules/
+
+# build
+dist/
+build/
+
+# arquivos temporários
+*.log
