@@ -1,0 +1,17 @@
+.avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+}
+
+.star {
+    color: yellow;
+}
+
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+    #testimonials .meta {
+        text-align: center;
+    }
+}

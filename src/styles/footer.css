@@ -1,0 +1,62 @@
+footer {
+    background-color: #8B4513;
+    background-image: linear-gradient(315deg, #8B4513 0%, #913831 74%);
+}
+
+#main-footer .separator {
+    color: var(--color-white);
+}
+
+footer h3,
+footer p {
+    color: var(--color-white);
+}
+
+footer p {
+    font-weight: 300;
+}
+
+.navbar ul li>a {
+    color: var(--color-white);
+    opacity: .8;
+    transition: opacity .3s ease;
+}
+
+.navbar ul li>a:hover {
+    opacity: 1;
+}
+
+#facebook,
+#instagram,
+#twitter {
+    background-color: var(--color-primary-dark);
+    box-shadow: var(--shadow-md);
+    padding: 16px;
+    color: var(--color-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: transform .3s ease-in;
+}
+
+#facebook:hover,
+#instagram:hover,
+#twitter:hover,
+#instagram:hover>svg,
+#facebook:hover>svg,
+#twitter:hover>svg {
+    transform: scale(1.1);
+}
+
+#contact address .flex-row>svg {
+    color: var(--color-primary-dark);
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+    #main-footer .main-content {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}

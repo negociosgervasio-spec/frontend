@@ -1,0 +1,107 @@
+#hero {
+    background: linear-gradient(to right, var(--color-primary-dark) 0%, var(--color-primary) 100%);
+    height: max-content;
+}
+
+#hero .content {
+    padding: 60px 0;
+}
+
+#hero .tagline {
+    font-size: 1.25rem;
+    font-weight: 300;
+    color: var(--color-white);
+    font-family: "Great Vibes", sans-serif;
+}
+
+#hero .tagline-wrapper>svg {
+    color: var(--color-white);
+}
+
+#hero>svg {
+    font-weight: 300;
+}
+
+#hero h1 {
+    font-size: 3rem;
+    color: var(--color-white);
+
+}
+
+#hero h1>span {
+    color: var(--color-primary-light);
+}
+
+#hero p {
+    font-size: 2rem;
+    color: #d9d9d9;
+}
+
+#hero .btn-primary {
+    animation: pulse 1s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: var(--shadow-sm);
+        transform: scale(.9);
+    }
+
+    50% {
+        box-shadow: var(--shadow-lg);
+    }
+
+    100% {
+        box-shadow: var(--shadow-sm);
+        transform: scale(1);
+    }
+}
+
+
+#hero .image-wrapper {
+    min-height: 100%;
+    height: 400px;
+    width: 100%;
+}
+
+#hero .image-wrapper>img {
+    height: 100%;
+    width: 100%;
+    object-fit: fill;
+    object-position: top;
+    border-radius: var(--radius-default);
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+    #hero .image-wrapper {
+        display: block;
+    }
+
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+    #hero .image-wrapper {
+        height: 600px;
+    }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+    #hero .container {
+        flex-direction: row;
+    }
+}
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1128px;
+        margin: 0 auto;
+        padding: 120px 0;
+    }
+}

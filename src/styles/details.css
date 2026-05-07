@@ -1,0 +1,42 @@
+#details {
+    background-color: #C4A484;
+    background-image: linear-gradient(315deg, #C4A484 0%, #fbc6b6 74%);
+}
+
+.card-details {
+    box-shadow: var(--box-shadow-sm);
+}
+
+.card-details {
+    overflow: hidden;
+}
+
+.card-details>.meta {
+    max-width: 460px;
+    display: -webkit-box;
+    /* -webkit-line-clamp: 4; */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+
+    .card-details {
+        box-shadow: none;
+    }
+
+    #pendant-card,
+    #box-card,
+    #exclusivity-card {
+        justify-self: flex-start;
+        flex-direction: row;
+    }
+
+    #roses-card,
+    #durability-card {
+        justify-self: flex-end;
+        flex-direction: row-reverse;
+    }
+}

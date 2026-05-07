@@ -1,0 +1,282 @@
+/* flex - grid */
+.flex-row,
+.flex-col {
+  display: flex;
+}
+
+.flex-row {
+  flex-direction: row;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.align-start {
+  align-items: flex-start;
+}
+
+.self-end {
+  align-self: flex-end;
+}
+
+.self-start {
+  align-self: flex-start;
+}
+
+.self-center {
+  align-self: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.grid-col {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(288px, 1fr));
+}
+
+/* text */
+.text-center {
+  text-align: center;
+}
+
+.text-start {
+  text-align: start;
+}
+
+/* gap */
+.gap-xxs {
+  gap: 4px;
+}
+
+.gap-xs {
+  gap: 8px
+}
+
+.gap-sm {
+  gap: 12px;
+}
+
+.gap-md {
+  gap: 16px;
+}
+
+.gap-lg {
+  gap: 24px;
+}
+
+.gap-xl {
+  gap: 32px;
+}
+
+.gap-xxl {
+  gap: 48px;
+}
+
+/* padding */
+.spacing-default {
+  padding: 120px 0;
+}
+
+
+/* margin */
+.mtop-md {
+  margin-top: 16px;
+}
+
+.mtop-xxl {
+  margin-top: 48px;
+}
+
+.container {
+  padding: 16px;
+}
+
+/* padding */
+.pad-sm {
+  padding: 12px;
+}
+
+.pad-md {
+  padding: 16px;
+}
+
+.pad-lg {
+  padding: 24px;
+}
+
+.pad-xl {
+  padding: 32px;
+}
+
+.pad-xxl {
+  padding: 48px;
+}
+
+/* texts */
+.heading {
+  font-size: 3rem;
+}
+
+.subheading {
+  font-size: 1.5rem;
+}
+
+/* buttons */
+.btn {
+  padding: 16px 32px;
+}
+
+.btn,
+.btn-lg {
+  border-radius: var(--radius-defalt);
+}
+
+.btn-lg {
+  padding: 20px 36px !important;
+}
+
+.btn-primary {
+  background-color: var(--color-primary-dark);
+  color: var(--color-white);
+  transition: transform var(--transition-default), box-shadow .5s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary-dark);
+  transform: scale(1.1);
+  box-shadow: var(--shadow-primary);
+}
+
+.btn-outline {
+  border: 1px solid var(--color-primary-light);
+  color: var(--color-primary-light);
+  transition: all .8s ease;
+}
+
+.btn-outline:hover {
+  background-color: var(--color-white);
+  color: var(--color-primary);
+}
+
+.btn-rounded {
+  border-radius: 50%;
+  padding: 1.5rem;
+  width: max-content;
+  height: max-content;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  opacity: 0;
+  transition: opacity .5s ease, box-shadow .5s ease-out, transform .3s ease-in;
+  box-shadow: var(--shadow);
+  /* posição inicial */
+  position: absolute;
+  bottom: 2rem;
+  right: 2rem;
+}
+
+/* quando hero não estiver visível */
+.btn-rounded.sticky {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  opacity: 1;
+}
+
+.btn-rounded:hover {
+  opacity: .9;
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-8px);
+}
+
+/* images */
+.image-wrapper {
+  overflow: hidden;
+  max-height: 720px;
+}
+
+.image-wrapper>img {
+  transition: transform 1s ease-in;
+  object-position: center;
+  object-fit: fill;
+}
+
+.image-wrapper:hover>img {
+  transform: scale(1.1);
+}
+
+/* cards */
+.card {
+  transition: transform .3s ease, box-shadow .5s ease-out;
+  box-shadow: var(--shadow-sm);
+}
+
+.card:hover {
+  transform: scaleY(-8px);
+  box-shadow: var(--shadow-lg);
+}
+
+.separator {
+  margin: 3rem;
+}
+
+section,
+footer {
+  padding: 4rem 16px;
+}
+
+/* animations */
+p,
+h2,
+h3 {
+  opacity: 0;
+  transition: transform 1s ease, opacity .8s ease;
+  transform: translateY(100%);
+}
+
+p.animated-text,
+h3.animated-text,
+h2.animated-text {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+
+  section,
+  footer {
+    padding: auto 2rem;
+  }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {}
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+  /* .container {
+    max-width: 1128px;
+    margin: 0 auto;
+  } */
+}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+
+  .container,
+  #main-header {
+    max-width: 1320px !important;
+    margin: 0 auto;
+  }
+}
