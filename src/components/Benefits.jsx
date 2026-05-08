@@ -7,8 +7,8 @@ const Benefits = () => {
         <section id="benefits">
             <div className="flex-col justify-between">
                 <div className="flex-col gap-lg text-center meta">
-                    <h2>Por Que Escolher a Love Forever</h2>
-                    <p>Excelência em cada detalhe</p>
+                    <h2 className="heading">Por Que Escolher a Love Forever</h2>
+                    <p className="subheading">Excelência em cada detalhe</p>
                 </div>
                 <div className="grid-col justify-between gap-lg mtop-xxl benefits-grid">
                     <article className="card benefits pad-xxl flex-col align-center text-center">
@@ -17,8 +17,8 @@ const Benefits = () => {
                                 <LuShield size={40} />
                             </div>
                             <div className="meta flex-col gap-lg">
-                                <h3 className="card-title">Garantia Vitalícia</h3>
-                                <p className="card-subtitle">Todas as nossas peças contam com garantia vitalícia e certificado de autenticidade.</p>
+                                <h3 className="card-title title">Garantia Vitalícia</h3>
+                                <p className="card-subtitle description">Todas as nossas peças contam com garantia vitalícia e certificado de autenticidade.</p>
                             </div>
                         </div>
                     </article>
@@ -29,8 +29,8 @@ const Benefits = () => {
                                 <LuTruck size={40} />
                             </div>
                             <div className="meta flex-col gap-lg">
-                                <h3 className="card-title">Entrega Segura</h3>
-                                <p className="card-subtitle">Envio rápido e seguro para todo o Brasil com rastreamento em tempo real.</p>
+                                <h3 className="card-title title">Entrega Segura</h3>
+                                <p className="card-subtitle description">Envio rápido e seguro para todo o Brasil com rastreamento em tempo real.</p>
                             </div>
                         </div>
                     </article>
@@ -41,8 +41,8 @@ const Benefits = () => {
                                 <LuMedal size={40} />
                             </div>
                             <div className="meta flex-col gap-lg">
-                                <h3 className="card-title">Qualidade Premium</h3>
-                                <p className="card-subtitle">Materiais nobres selecionados e acabamento artesanal de alta qualidade.</p>
+                                <h3 className="card-title title">Qualidade Premium</h3>
+                                <p className="card-subtitle description">Materiais nobres selecionados e acabamento artesanal de alta qualidade.</p>
                             </div>
                         </div>
                     </article>

@@ -9,7 +9,7 @@ const CallToAction = ({ link = "#" }) => {
         <section id="call-to-action">
             <div className="grid-col gap-lg">
                 <div className="flex-col gap-lg meta text-start">
-                    <h2>Garanta já o presente que transmite amor eterno.</h2>
+                    <h2 className='title'>Garanta já o presente que transmite amor eterno.</h2>
                     <a href={link} className="btn-lg btn-primary" id='btn-cta'>Comprar Agora</a>
                 </div>
                 <div className="image-wrapper">

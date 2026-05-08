@@ -39,16 +39,11 @@ function App() {
       })
     })
 
-    const ps = document.querySelectorAll('subheading')
-    ps.forEach((el) => observer.observe(el))
+    const animatedElements = document.querySelectorAll(
+      '.description, .title, .subtitle, .heading, .subheading')
+    animatedElements.forEach((el) => observer.observe(el))
 
-    const titles = document.querySelectorAll("heading")
-    titles.forEach((el) => observer.observe(el))
-
-    const headings = document.querySelectorAll("h2")
-    headings.forEach(el => observer.observe(el))
-
-  },)
+  }, [])
 
   return (
     <div className="app">

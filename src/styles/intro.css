@@ -43,7 +43,7 @@
     font-size: 1rem;
 }
 
-.title {
+#intro .brand-title {
     position: relative;
     font-style: italic;
     background: linear-gradient(to left, #F5DEB3 0%, #8F8268 100%);
@@ -54,7 +54,7 @@
     font-size: 1.5rem;
 }
 
-.title::after {
+#intro .brand-title::after {
     content: "";
     position: absolute;
     left: 0;

@@ -232,21 +232,24 @@ footer {
 }
 
 /* animations */
-p,
-h2,
-h3 {
+.title,
+.description,
+.heading,
+.subheading,
+.subtitle {
   opacity: 0;
   transition: transform 1s ease, opacity .8s ease;
   transform: translateY(100%);
 }
 
-p.animated-text,
-h3.animated-text,
-h2.animated-text {
+.title.animated-text,
+.description.animated-text,
+.heading.animated-text,
+.subheading.animated-text,
+.subtitle.animated-text {
   transform: translateY(0);
   opacity: 1;
 }
-
 
 /* Small devices (landscape phones, 576px and up) */
 @media (min-width: 576px) {
